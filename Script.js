@@ -110,7 +110,7 @@ function Chat() {
           Enlace.play();
           Envio.play();
           Erro.pause();
-        } else if (URL.includes('pelisflix')) {
+        } else if (URL.includes('lamovie.la')) {
           URL = `https://lamovie.github.io/La-Movie-Delux/AUX.html?titulo=${NN}&url=${URL}`;    
           Respuesta = BOT + `Aquí tienes el enlace a: ${NN} <br/><br/><a href="${URL}" target="_blank">👉🏾🔗🔗🔗👈🏾</a>`;
           No.style.display = 'none';
